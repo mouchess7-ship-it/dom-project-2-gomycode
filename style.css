@@ -1,0 +1,32 @@
+/* Center content */
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* Color box */
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: lightblue; /* default color */
+  margin: 20px auto;
+  border: 2px solid #333;
+  border-radius: 8px;
+}
+
+/* Button styling */
+#change-color-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#change-color-btn:hover {
+  background-color: #45a049;
+}
